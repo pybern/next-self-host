@@ -115,7 +115,7 @@ sudo cat > /etc/nginx/sites-available/toiapp <<EOL
 limit_req_zone \$binary_remote_addr zone=mylimit:10m rate=10r/s;
 server {
     listen 80;
-    server_name $TOI_DOMAIN_NAME;
+    server_name $DOMAIN_NAME;
     # Enable rate limiting
     limit_req zone=mylimit burst=20 nodelay;
     location / {
