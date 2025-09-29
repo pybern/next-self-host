@@ -10,7 +10,7 @@ DOMAIN_NAME="5.223.78.55" # replace with your own
 EMAIL="bernard.hex@gmail.com" # replace with your own
 
 # Script Vars
-REPO_URL="https://github.com/pybern/next-self-host-1.git"
+REPO_URL="https://github.com/pybern/next-self-host.git"
 APP_DIR=~/myapp
 SWAP_SIZE="1G"  # Swap size of 1GB
 
